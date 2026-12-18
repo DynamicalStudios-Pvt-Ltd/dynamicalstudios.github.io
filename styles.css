@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* Modern dark black */
+    color: platinum; /* Text color */
+    perspective: 1000px; /* Added for 3D effect */
+}
+
+header {
+    background: #35424a;
+    color: #ffffff;
+    padding: 10px 0;
+    text-align: center;
+    transform: translateZ(10px); /* Added for 3D effect */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /* Added for depth */
+}
+
+main {
+    padding: 20px;
+    transform: translateZ(5px); /* Added for 3D effect */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /* Added for depth */
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #35424a;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    transform: translateZ(5px); /* Added for 3D effect */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); /* Added for depth */
+}
+
+button:hover {
+    background-color: #45a049;
+    transform: translateZ(10px); /* Added for 3D effect on hover */
+}
+
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) translateZ(10px); /* Added for 3D effect */
+    background-color: rgba(0, 0, 0, 0.8);
+    color: platinum;
+    padding: 20px;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7); /* Added for depth */
+}
+
+.modal h2 {
+    color: platinum;
+}
+
+.modal button {
+    background-color: #35424a;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 5px 10px;
+}
